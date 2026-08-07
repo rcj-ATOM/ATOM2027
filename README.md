@@ -31,3 +31,10 @@ Software
 
 -Visual Studio Code
 (platformIO)
+
+
+
+## 更新履歴
+2026.08.07- add DALTON_MAX_v1
+
+
